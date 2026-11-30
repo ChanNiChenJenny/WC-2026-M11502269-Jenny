@@ -28,8 +28,7 @@ nr-rrc
 
 Find one `MIB` packet and one `SIB1` packet. Record the frame number of each and provide screenshots.
 > **Ans**:
-> MIB：frame 2
-> SIB1：frame 3
+> MIB：frame 2, SIB1：frame 3
 
 ![image](Image/2.png)
 
@@ -86,9 +85,7 @@ Submit one UE-log screenshot and one Wireshark screenshot. Briefly answer:
 Return to Wireshark and clear the display filter. Press `Cmd/Ctrl + F`, choose **Packet details** as the search scope, and search for `RAR` or `Random Access Response`. After locating the packet, record its frame number and find the following values in `MAC-NR RAR`:
 
 > **Ans**: 
-> frame number = **490**
-> RAPID = **16**
-> Temporary C-RNTI = **0xf21e(61982)**
+> frame number = **490**, RAPID = **16**, Temporary C-RNTI = **0xf21e(61982)**
 
 ![image](Image/6.png)
 
@@ -109,8 +106,7 @@ nr-rrc.rrcSetupRequest_element
 Expand `UL-CCCH-Message → rrcSetupRequest` and find:
 
 > **Ans**:
-> Frame number = **491**
-> Context RNTI = **0xf21e(61982)**
+> Frame number = **491**, Context RNTI = **0xf21e(61982)**
 
 ![image](Image/7.png)
 
@@ -131,9 +127,7 @@ nr-rrc.rrcSetup_element
 Expand `DL-CCCH-Message → rrcSetup` and find:
 
 > **Ans**: 
-> Frame number = **492**
-> Context RNTI = **0xf21e (61982)**
-> rrc-TransactionIdentifier = **1**
+> Frame number = **492**, Context RNTI = **0xf21e (61982)**, rrc-TransactionIdentifier = **1**
 
 
 Check whether `Contention Resolution` also appears in the packet.
@@ -166,9 +160,7 @@ RLC-NR → PDCP-NR → NR Radio Resource Control (RRC) protocol
 Expand `message: c1` further and confirm that it contains `rrcSetupComplete`. Record:
 
 > **Ans**:
-> Frame number = **498**
-> Context RNTI = **0xf21e(61982)**
-> rrc-TransactionIdentifier = **1**
+> Frame number = **498**, Context RNTI = **0xf21e(61982)**, rrc-TransactionIdentifier = **1**
 
 ![image](Image/9.png)
 
@@ -191,10 +183,10 @@ grep -nE '4-Step RA procedure succeeded|Received NR_RRCSetup|RRCSetupComplete|St
 From the output, record:
 
 > **Ans**:
-> 4-Step RA procedure succeeded: line **87**
-> Received NR_RRCSetup: line **88**
-> State = NR_RRC_CONNECTED: line **90**
-> Generating RRCSetupComplete: line **93**
+> * 4-Step RA procedure succeeded: line **87**
+> * Received NR_RRCSetup: line **88**
+> * State = NR_RRC_CONNECTED: line **90**
+> * Generating RRCSetupComplete: line **93**
 
 
 Submit a screenshot of this log output and briefly answer:
