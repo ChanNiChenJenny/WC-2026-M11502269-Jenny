@@ -1,4 +1,4 @@
-# Lab 5: From Initial Access to RRC Connection Setup (Student Guide)
+# Lab 5: From Initial Access to RRC Connection Setup 
 
 ## Task 1: From Cell Search to Msg2 RAR — 35 points
 
@@ -53,9 +53,7 @@ Record the Msg1 log line number. From the line that shows the actual PRACH trans
 ![image](Image/4.png)
 
 > **Ans**:
-> Msg1 log line = **81**
-> frame.slot = **553.19**
-> preambleIndex = **16**
+> Msg1 log line = **81**, frame.slot = **553.19**, preambleIndex = **16**
 
 Next, return to Wireshark. Clear the display filter, press `Cmd/Ctrl + F`, choose **Packet details** as the search scope, and search for:
 
