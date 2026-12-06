@@ -83,6 +83,7 @@ UE log: line 109 `Found SIB19`; line 112 `k_offset = 40 ms (40 slots)`. (`timing
 ![image](Image/6.jpg)
 
 ![image](Image/7.jpg)
+
 ```text
 Number of PRACH transmissions in UE log = 421
 Successful-chain PRACH frame.slot = 710.4
@@ -103,6 +104,7 @@ RACH Attempt Number = 0
 **Step 2**
 
 ![image](Image/8.jpg)
+
 ```text
 RAR frame number = 3176
 RA-RNTI = 61
@@ -124,6 +126,7 @@ Temporary C-RNTI = 7248 (0x1c50)
 **Step 1**
 
 ![image](Image/9.jpg)
+
 ```text
 RRCSetupRequest frame number = 3183
 Context RNTI = 7248
@@ -142,6 +145,7 @@ establishmentCause = mo-Signalling
 **Step 2**
 
 ![image](Image/10.jpg)
+
 ```text
 RRCSetup frame number = 3184
 Context RNTI = 7248
@@ -161,6 +165,7 @@ SRB identity = 1
 **Step 3**
 
 ![image](Image/11.jpg)
+
 ```text
 RRCSetupComplete frame number = not decodable (see Note)
 Context RNTI = 7248
@@ -181,6 +186,7 @@ Note: `nr-rrc.rrcSetupComplete_element` finds no packet in this capture. The UE 
 **Step 4**
 
 ![image](Image/12.jpg)
+
 ```text
 4-Step RA procedure succeeded = line 334
 Received NR_RRCSetup = line 335
