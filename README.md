@@ -55,12 +55,19 @@ The network is deployed using OpenAirInterface (OAI).
 
 - **LAB5 : From Initial Access to RRC Connection Setup**
   - Assignment Information:[Lab5](https://github.com/zongyi0311/WC-course-2026/tree/main/Lab5)
-  - **Deadline : 12:00, Dec. 12**
+  - **Deadline : 12:00, Dec. 2**
   - Goal:
     - Trace a successful NR Initial Access procedure from cell search to RRC_CONNECTED.
     - Use UE logs and Wireshark MAC-NR PCAP to identify MIB/SIB1, 4-step Random Access, and RRC setup messages.
     - Reconstruct the UE–gNB message sequence and distinguish RAN access from 5GC registration.
   - delivery: [LAB5](LAB5/LAB5.md). 
   - [ ] Peer review :[Vote the Top3](https://docs.google.com/forms/d/e/1FAIpQLSfpKvx7YearQIE6tBgbepTxCc5qGPC8sktOcpu58qNb8HB_iA/viewform)
-
-    
+ 
+- **LAB6 :NTN Initial Access and RRC Connection Setup**
+  - Assignment Information:[Lab6](https://github.com/zongyi0311/WC-course-2026/blob/main/Lab6/Lab6.md)  
+  - **Deadline : 12:00, Dec. 9**
+  - Goal:
+    - Understand the purpose of F1 handover.
+    - Trace a successful UE move from the source DU to the target DU using logs and PCAP evidence.
+  - delivery: [LAB6](LAB6/LAB6.md). 
+  - [ ] Peer review :[Vote the Top3](https://docs.google.com/forms/d/e/1FAIpQLSf7LuYRp0jTmfN4hQoChR6NOzXS5q7o7MQa-VEUOvX5YjM2xg/viewform)
