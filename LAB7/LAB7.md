@@ -27,7 +27,7 @@ printf '%d\n' 0xVALUE
 ```
 
 ```text
-gNB_ID in decimal = __3584____
+gNB_ID in decimal = 3584
 ```
 
 ![image](Image/1.jpg)
