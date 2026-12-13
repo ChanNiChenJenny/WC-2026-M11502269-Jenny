@@ -45,7 +45,7 @@ The network is deployed using OpenAirInterface (OAI).
 
 - **LAB4 : O-RAN Advanced**
     - Assignment Information:[Lab4](https://hackmd.io/uMmEMQrUSvay4aWaGphB7g)
-    -  **Deadline : 12:00, Nov. 25**
+    -  **Deadline : 12:00, Nov. 23**
     -  Goal:
         -  The network is deployed using OpenAirInterface (OAI) with an F1-split gNB architecture, where the gNB is separated into a Central Unit (CU) and a Distributed Unit (DU).
         -  Students will observe and analyze the communication between different network components, including CU, DU, 5G Core and UEs. The lab also introduces important protocols such as F1AP, NGAP, GTP, RLC, and E2AP.
@@ -55,7 +55,7 @@ The network is deployed using OpenAirInterface (OAI).
 
 - **LAB5 : From Initial Access to RRC Connection Setup**
   - Assignment Information:[Lab5](https://github.com/zongyi0311/WC-course-2026/tree/main/Lab5)
-  - **Deadline : 12:00, Dec. 2**
+  - **Deadline : 12:00, Nov. 30**
   - Goal:
     - Trace a successful NR Initial Access procedure from cell search to RRC_CONNECTED.
     - Use UE logs and Wireshark MAC-NR PCAP to identify MIB/SIB1, 4-step Random Access, and RRC setup messages.
@@ -65,9 +65,17 @@ The network is deployed using OpenAirInterface (OAI).
  
 - **LAB6 :NTN Initial Access and RRC Connection Setup**
   - Assignment Information:[Lab6](https://github.com/zongyi0311/WC-course-2026/blob/main/Lab6/Lab6.md)  
-  - **Deadline : 12:00, Dec. 9**
+  - **Deadline : 12:00, Dec. 7**
   - Goal:
     - Understand the purpose of F1 handover.
     - Trace a successful UE move from the source DU to the target DU using logs and PCAP evidence.
   - delivery: [LAB6](LAB6/LAB6.md). 
   - [ ] Peer review :[Vote the Top3](https://docs.google.com/forms/d/e/1FAIpQLSf7LuYRp0jTmfN4hQoChR6NOzXS5q7o7MQa-VEUOvX5YjM2xg/viewform)
+
+- **LAB7 :O-RAN Near-RT RIC and xApp**
+  - Assignment Information:[Lab7](https://github.com/zongyi0311/WC-course-2026/blob/main/Lab7/Lab7.md) 
+  - **Deadline : 12:00, Dec. 14**
+  - Goal:
+    - Connect a gNB to a Near-RT RIC over E2, subscribe an xApp to KPM measurements over E42, and observe how the reported KPIs change across Idle / DL / UL traffic — without touching RAN control.
+  - delivery: [LAB7](LAB7/LAB7.md). 
+  - [ ] Peer review :[Vote the Top3](https://docs.google.com/forms/d/e/1FAIpQLScpTLLROBw1Hvy7dODd7aZQt83lIx5AdUedCdexvX-4gMDTjw/viewform)
