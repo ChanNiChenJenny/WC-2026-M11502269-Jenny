@@ -51,10 +51,10 @@ Find and record:
 
 ```text
 E2 Agent initialization: 
-    RIC address= **127.0.0.1**
-    port= **36421**
-Line showing E2 SETUP-REQUEST tx = line __ **110**   ____
-Line showing E2 SETUP RESPONSE rx = line ___**111**___
+    RIC address= 127.0.0.1
+    port= 36421
+Line showing E2 SETUP-REQUEST tx = line 110
+Line showing E2 SETUP RESPONSE rx = line 111
 ```
 
 ![image](Image/2-1.jpg)
@@ -122,19 +122,12 @@ cmake --build build --target xapp_hw -j"$(nproc)"
 Submit **one** screenshot of the xApp output containing all four items below.
 Highlight each one.
 
-| Required item in the screenshot | Points |
-|---|---:|
-| E42 Setup Request transmission and E42 Setup Response reception | 4 |
-| The line reporting the number of connected E2 nodes | 3 |
-| The `E2 node 0 info` line, including PLMN and RAN type | 3 |
-| The line listing supported RAN Function IDs | 2 |
-
 Record:
 
 ```text
-Connected E2 nodes = **1**
-nb_id reported by the xApp = **3584**
-Supported RAN Function IDs = **2, 3, 142, 143, 144, 145, 146, 148**
+Connected E2 nodes = 1
+nb_id reported by the xApp = 3584
+Supported RAN Function IDs = 2, 3, 142, 143, 144, 145, 146, 148
 ```
 
 ![image](Image/3.jpg)
@@ -262,7 +255,7 @@ Find lines equivalent to:
 ```
 ![image](Image/9.jpg)
 
-![image](Image/10.jpg)
+![image](Image/2.jpg)
 
 Record:
 
@@ -388,32 +381,8 @@ evidence labelled on every message, 2 points.
 
 ![image](Image/6.jpg)
 
-```mermaid
-sequenceDiagram
-    participant X as KPM xApp
-    participant R as Near-RT RIC
-    participant G as gNB (E2 Agent)
-
-    Note over G,R: E2 Setup
-    G->>R: 1. E2 Setup Request<br/>gnb.log:110 tx / ric.log:16 rx
-    R->>G: 2. E2 Setup Response<br/>gnb.log:111 rx
-
-    Note over X,R: E42 Setup
-    X->>R: 3. E42 Setup Request<br/>xapp-kpm.log:22 / ric.log:28
-    R->>X: 4. E42 Setup Response<br/>xapp-kpm.log:23 / ric.log:29
-
-    Note over X,G: KPM Subscription
-    X->>R: 5. RIC Subscription Request (RAN_FUNC_ID 2)<br/>xapp-kpm.log:26
-    R->>X: 6. RIC Subscription Response<br/>xapp-kpm.log:27
-
-    loop periodic KPM report (100 reports in this run)
-        G->>R: RIC Indication (KPM report)
-        R->>X: 7. RIC Indication<br/>xapp-kpm.log:30 (report 1) ... 261 (report 22, DL) ... 855 (report 76, UL) ... 1119 (report 100)
-    end
-
-    Note over X,G: RIC Control Request position
-    X--xR: RIC Control Request (NOT OBSERVED)<br/>no match in ric.log / xapp-kpm.log / gnb.log (grep exit code 1)
-```
+![image](Image/21.png)
+  
 ### Step 2: Separate capability, data and control — 5 points
 
 Complete this table. Every row needs a specific log line as evidence.
@@ -422,7 +391,7 @@ Complete this table. Every row needs a specific log line as evidence.
 |---|---|---|
 | The gNB supports the KPM Service Model |Yes |ric.log:17 ![image](Image/17.jpg)|
 | The RIC knows this gNB exists | Yes|ric.log:16 ![image](Image/18.jpg)|
-| An xApp receives KPM measurements from this gNB | Yes|xapp-kpm.log:261 ![image](Image/19.jpg)|
+| An xApp receives KPM measurements from this gNB | Yes|xapp-kpm.log:261 ![image](Image/11.jpg)|
 | An xApp changed the gNB scheduler | No|grep returned no match (exit code 1)![image](Image/20.jpg) |
 
 ### Step 3: The message that never appeared — 3 points
