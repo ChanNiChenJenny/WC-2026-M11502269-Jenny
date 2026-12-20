@@ -213,7 +213,7 @@ grep "PDSCHMCSDist" lab8-artifacts/xapp-kpm-bad.log | tail -29
 
 `CARR.PDSCHMCSDist` is not available in v2.4.0 (0 matches in both logs):
 
-![image](Image/task3-3.jpg)
+![image](Image/task3-3c.jpg)
 
 Record:
 
