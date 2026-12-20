@@ -1,4 +1,4 @@
-# Lab 8: Channel Models and KPM Observation (Student Guide)
+# Lab 8: Channel Models and KPM Observation 
 > **Notes (OAI v2.4.0):**
 > - `grep 'SINR' ue.log` returns nothing in v2.4.0. The UE was started with `--log_config.phy_log_level debug` and the SINR is taken from the `SS-SINR` line. With debug on, iperf3 dropped to 4.55 Mbit/s, so the throughput runs used a UE without debug; SINR was read in separate UE sessions at the same noise setting (−60 / −5).
 > - `CARR.PDSCHMCSDist` does not exist in v2.4.0 (0 matches in both logs). MCS statistics from the gNB log (`dlsch_rounds … MCS (0) N`) were used instead. Counts are numbers of statistic lines, and the bad-channel counts only use log lines written after the good run ended.
