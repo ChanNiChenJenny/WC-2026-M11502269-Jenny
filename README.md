@@ -79,3 +79,11 @@ The network is deployed using OpenAirInterface (OAI).
     - Connect a gNB to a Near-RT RIC over E2, subscribe an xApp to KPM measurements over E42, and observe how the reported KPIs change across Idle / DL / UL traffic — without touching RAN control.
   - delivery: [LAB7](LAB7/LAB7.md). 
   - [ ] Peer review :[Vote the Top3](https://docs.google.com/forms/d/e/1FAIpQLScpTLLROBw1Hvy7dODd7aZQt83lIx5AdUedCdexvX-4gMDTjw/viewform)
+
+
+- **LAB8 :Channel Models and KPM Observation**
+  - Assignment Information:[Lab8](https://github.com/OscarZeroTW/WC-2026-M11402262-Oscar/blob/main/Lab/Lab8/Lab8.md)
+  - **Deadline : 12:00, Dec. 21**
+  - Goal:Use the channel model to create good and bad downlink conditions. Compare KPM measurements to see how channel quality affects throughput and MCS.
+  - delivery: [LAB8](LAB8/LAB8.md).
+  - [ ] Peer review :[Vote the Top3](https://docs.google.com/forms/d/e/1FAIpQLSdJ4jQJZkxEUs4ugRAqluvHCgLDCkMjgq0BugoNUrblVG9KAw/viewform)
